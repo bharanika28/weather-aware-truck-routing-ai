@@ -1,0 +1,33 @@
+{
+  "name": "weatherroute-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Weather-aware truck routing and risk assessment frontend",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-leaflet": "^4.2.1",
+    "react-router-dom": "^6.30.0",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@rollup/wasm-node": "^4.71.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.4.0"
+  },
+  "overrides": {
+    "vite": {
+      "rollup": "npm:@rollup/wasm-node@4.71.1"
+    }
+  }
+}

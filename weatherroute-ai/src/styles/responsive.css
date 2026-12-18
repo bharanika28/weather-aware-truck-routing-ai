@@ -1,0 +1,30 @@
+@media (max-width: 1280px) {
+  .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .route-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .date { display: none; }
+}
+@media (max-width: 1100px) {
+  .grid-2-1, .planner, .forecast-grid { grid-template-columns: minmax(0, 1fr); }
+  .recommend { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 900px) {
+  .sidebar { position: fixed; left: 0; translate: -100% 0; visibility: hidden; transition: translate .25s, visibility .25s; }
+  .sidebar.open { translate: 0 0; visibility: visible; }
+  .logo .close, .menu-btn { display: grid; }
+  .scrim { display: block; position: fixed; inset: 0; z-index: 1150; border: 0; background: rgb(11 27 53 / 45%); }
+}
+@media (max-width: 700px) {
+  .content { padding: 14px 12px 28px; }
+  .topbar { padding: 9px 12px; gap: 8px; flex-wrap: wrap; }
+  .search { order: 5; width: 100%; margin-left: 0; }
+  .page-title { flex: 1; min-width: 0; }
+  .crumbs { display: none; }
+  .stat-grid, .grid-3, .route-grid { grid-template-columns: minmax(0, 1fr); }
+  .recommend dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .page-intro { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .map-card, .forecast-map { min-height: 460px; height: 460px; }
+  .map-legend { grid-template-columns: 1fr 1fr; }
+  .alerts-menu { position: fixed; left: 12px; right: 12px; top: 56px; width: auto; }
+  .count { margin-left: 0; }
+}
